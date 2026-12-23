@@ -6,7 +6,7 @@ class Solution {
             if (nums[i-1] == nums[i] ) {
             }
             else {
-               nums[index] =nums[i];
+                nums[index] = nums[i];
                 index ++;
                 ans++;
             }
